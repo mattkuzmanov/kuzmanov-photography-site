@@ -128,19 +128,6 @@
     $$('.reveal').forEach(el => io.observe(el));
   }
 
-  /* ---------- Музика: зарежда се чак при първо действие (не тежи на първото зареждане) ---------- */
-  const mBtn = $('[data-music]');
-  if (mBtn) {
-    let audio = null;
-    const label = $('[data-music-label]', mBtn);
-    const sync = () => { const on = audio && !audio.paused; mBtn.setAttribute('aria-pressed', on); mBtn.classList.toggle('playing', !!on); if (label) label.textContent = on ? 'Спри музика' : 'Пусни музика'; };
-    const get = () => { if (!audio) { audio = new Audio(`${ROOT}audio/inspiring-cinematic-ambient.mp3`); audio.loop = true; audio.volume = .2; audio.addEventListener('play', sync); audio.addEventListener('pause', sync); } return audio; };
-    const auto = e => { if (e.target.closest('[data-music]')) return; if (e.type === 'keydown' && !['Enter', ' '].includes(e.key)) return; stopAuto(); get().play().catch(() => {}); };
-    const stopAuto = () => { document.removeEventListener('click', auto); document.removeEventListener('keydown', auto); };
-    document.addEventListener('click', auto); document.addEventListener('keydown', auto);
-    mBtn.addEventListener('click', () => { stopAuto(); const a = get(); a.paused ? a.play().catch(() => {}) : a.pause(); });
-    sync();
-  }
 
   $$('[data-year]').forEach(el => { el.textContent = new Date().getFullYear(); });
 
