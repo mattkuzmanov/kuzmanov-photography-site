@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>3 концепции за нов сайт — Kuzmanov Photography</title>
+<style>
+@font-face{font-family:Manrope;font-weight:400 800;font-display:swap;src:url(shared/fonts/Manrope-normal-400-800-cyrillic.woff2) format('woff2');unicode-range:U+0400-045F}
+@font-face{font-family:Manrope;font-weight:400 800;font-display:swap;src:url(shared/fonts/Manrope-normal-400-800-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+*{box-sizing:border-box;font-feature-settings:"locl" 0}
+body{margin:0;background:#ecebe7;color:#141414;font:16px/1.6 Manrope,system-ui,sans-serif}
+.wrap{width:min(1200px,calc(100% - 32px));margin:0 auto;padding:48px 0 80px}
+h1{font-size:clamp(30px,4vw,48px);letter-spacing:-.04em;line-height:1.05;margin:0 0 12px}
+.lead{color:#555;max-width:720px;margin:0 0 40px}
+.card{display:grid;grid-template-columns:1fr 200px 320px;gap:24px;align-items:center;background:#fff;border-radius:24px;padding:18px;margin-bottom:18px;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 20px 50px rgba(0,0,0,.1)}
+.card img{width:100%;height:auto;border-radius:14px;display:block;border:1px solid #e5e5e5}
+.card .m{border-radius:18px;max-height:360px;object-fit:cover;object-position:top}
+.k{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#888}
+h2{font-size:28px;letter-spacing:-.03em;margin:6px 0 10px;line-height:1.1}
+ul{margin:0 0 16px;padding-left:18px;color:#444;font-size:15px}
+.go{display:inline-block;padding:10px 18px;border-radius:999px;background:#141414;color:#fff;font-weight:700;font-size:14px}
+.note{background:#fff;border-radius:20px;padding:22px 26px;color:#444;font-size:15px}
+.note b{color:#141414}
+@media(max-width:900px){.card{grid-template-columns:1fr 110px}.card>div{grid-column:1/-1;order:-1}}
+</style>
+</head>
+<body><div class="wrap">
+<h1>3 концепции за новия сайт</h1>
+<p class="lead">Едно и също реално съдържание (111-те портрета, YouTube плейлистите, услуги, условия, отзиви, контакти), подредено в три различни стила. Отвори всяка, разгледай я и на телефона, и ми кажи коя харесваш или какво да смесим.</p>
+
+<a class="card" href="a/"><img src="shared/img/preview-a.webp" width="960" height="600" alt="Концепция A на компютър"><img class="m" src="shared/img/preview-a-m.webp" width="260" height="563" alt="Концепция A на телефон" loading="lazy">
+<div><span class="k">Концепция A</span><h2>Editorial — светъл, като списание</h2><ul><li>Топъл светъл фон, елегантен серифен шрифт</li><li>„Избрани кадри“ като страница от списание + masonry галерия, в която снимките не се режат</li><li>Спокоен, премиум усет — подходящ за портрети и личен бранд</li></ul><span class="go">Отвори A →</span></div></a>
+
+<a class="card" href="b/"><img src="shared/img/preview-b.webp" width="960" height="600" alt="Концепция B на компютър"><img class="m" src="shared/img/preview-b-m.webp" width="260" height="563" alt="Концепция B на телефон" loading="lazy">
+<div><span class="k">Концепция B</span><h2>Cinematic — тъмен, кино</h2><ul><li>Цял екран със снимки още в началото (на телефон се сменят плавно)</li><li>Запазва сегашния ти стил (графит + златно), но по-драматичен и подреден</li><li>Най-силен при видео/YouTube работата</li></ul><span class="go">Отвори B →</span></div></a>
+
+<a class="card" href="c/"><img src="shared/img/preview-c.webp" width="960" height="600" alt="Концепция C на компютър"><img class="m" src="shared/img/preview-c-m.webp" width="260" height="563" alt="Концепция C на телефон" loading="lazy">
+<div><span class="k">Концепция C</span><h2>Bold — портфолиото първо</h2><ul><li>Огромно име, лента със снимки и веднага галерия</li><li>Модерен „bento“ стил, оранжев акцент</li><li>На телефон има закачена лента „Обади се / Имейл / Instagram“ — за повече запитвания</li></ul><span class="go">Отвори C →</span></div></a>
+
+<div class="note"><b>Общо за трите:</b> снимките се зареждат в по-малки версии за телефон (2–4 пъти по-леки), лайтбоксът сменя със стрелки и плъзгане, старите линкове за споделяне на снимка (?photo=…) работят, шрифтовете се зареждат от сайта (без Google), музиката тръгва чак при първо кликване, без да тежи на зареждането.</div>
+</div></body></html>
