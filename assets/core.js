@@ -1,7 +1,7 @@
 /* Общо поведение за трите концепции: галерия, lightbox, контакти, меню, музика. Без библиотеки. */
 (() => {
-  const ROOT = document.documentElement.dataset.root || '../../';
-  const SHARED = document.documentElement.dataset.shared || '../shared/';
+  const ROOT = document.documentElement.dataset.root ?? '../../';
+  const SHARED = document.documentElement.dataset.shared ?? '../shared/';
   const P = (window.MK_PHOTOS || []).map(([name, w, h, tw], i) => ({ i, name, w, h, tw }));
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
