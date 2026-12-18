@@ -89,6 +89,7 @@ body{padding-bottom:84px}
 .dlg{width:100%;max-width:none;margin:auto 0 0;border-radius:26px 26px 0 0;max-height:94dvh}
 .dlg-body{padding:22px 18px}
 }
+.allgrid.collapsed .mk-shot:nth-child(n+7){display:none}
 </style>
 </head>
 <body>
@@ -134,7 +135,7 @@ body{padding-bottom:84px}
  <div class="sec-head reveal"><div><h2>Любими <em>кадри</em></h2><p style="margin-top:10px">Плъзни настрани — или разгледай всички 111 портрета отдолу.</p></div><div class="car-nav"><button type="button" data-car="featCar" data-dir="-1" aria-label="Назад">←</button><button type="button" data-car="featCar" data-dir="1" aria-label="Напред">→</button></div></div>
  <div class="car feat" id="featCar"><a href="images/portraits-2026/full/011-dsc00845.webp" data-photo="7"><img src="assets/img/t400/011-dsc00845.webp" srcset="assets/img/t400/011-dsc00845.webp 400w, images/portraits-2026/thumbs/011-dsc00845.webp 800w" sizes="(max-width:760px) 68vw, 320px" width="400" height="320" alt="Портрет — кадър 008" decoding="async" loading="lazy"></a><a href="images/portraits-2026/full/066-dsc05597_cr.webp" data-photo="42"><img src="assets/img/t400/066-dsc05597_cr.webp" srcset="assets/img/t400/066-dsc05597_cr.webp 400w, images/portraits-2026/thumbs/066-dsc05597_cr.webp 640w" sizes="(max-width:760px) 68vw, 320px" width="400" height="500" alt="Портрет — кадър 043" decoding="async" loading="lazy"></a><a href="images/portraits-2026/full/019-dsc01314.webp" data-photo="4"><img src="assets/img/t400/019-dsc01314.webp" srcset="assets/img/t400/019-dsc01314.webp 400w, images/portraits-2026/thumbs/019-dsc01314.webp 640w" sizes="(max-width:760px) 68vw, 320px" width="400" height="500" alt="Портрет — кадър 005" decoding="async" loading="lazy"></a><a href="images/portraits-2026/full/048-dsc03841.webp" data-photo="80"><img src="assets/img/t400/048-dsc03841.webp" srcset="assets/img/t400/048-dsc03841.webp 400w, images/portraits-2026/thumbs/048-dsc03841.webp 640w" sizes="(max-width:760px) 68vw, 320px" width="400" height="500" alt="Портрет — кадър 081" decoding="async" loading="lazy"></a><a href="images/portraits-2026/full/052-dsc04285.webp" data-photo="36"><img src="assets/img/t400/052-dsc04285.webp" srcset="assets/img/t400/052-dsc04285.webp 400w, images/portraits-2026/thumbs/052-dsc04285.webp 640w" sizes="(max-width:760px) 68vw, 320px" width="400" height="500" alt="Портрет — кадър 037" decoding="async" loading="lazy"></a><a href="images/portraits-2026/full/108-dsc09172.webp" data-photo="107"><img src="assets/img/t400/108-dsc09172.webp" srcset="assets/img/t400/108-dsc09172.webp 400w, images/portraits-2026/thumbs/108-dsc09172.webp 640w" sizes="(max-width:760px) 68vw, 320px" width="400" height="500" alt="Портрет — кадър 108" decoding="async" loading="lazy"></a><a href="images/portraits-2026/full/074-dsc06366.webp" data-photo="93"><img src="assets/img/t400/074-dsc06366.webp" srcset="assets/img/t400/074-dsc06366.webp 400w, images/portraits-2026/thumbs/074-dsc06366.webp 640w" sizes="(max-width:760px) 68vw, 320px" width="400" height="500" alt="Портрет — кадър 094" decoding="async" loading="lazy"></a><a href="images/portraits-2026/full/072-dsc05967.webp" data-photo="46"><img src="assets/img/t400/072-dsc05967.webp" srcset="assets/img/t400/072-dsc05967.webp 400w, images/portraits-2026/thumbs/072-dsc05967.webp 640w" sizes="(max-width:760px) 68vw, 320px" width="400" height="500" alt="Портрет — кадър 047" decoding="async" loading="lazy"></a><a href="images/portraits-2026/full/015-dsc00902.webp" data-photo="9"><img src="assets/img/t400/015-dsc00902.webp" srcset="assets/img/t400/015-dsc00902.webp 400w, images/portraits-2026/thumbs/015-dsc00902.webp 800w" sizes="(max-width:760px) 68vw, 320px" width="400" height="320" alt="Портрет — кадър 010" decoding="async" loading="lazy"></a><a href="images/portraits-2026/full/007-dsc00535.webp" data-photo="14"><img src="assets/img/t400/007-dsc00535.webp" srcset="assets/img/t400/007-dsc00535.webp 400w, images/portraits-2026/thumbs/007-dsc00535.webp 640w" sizes="(max-width:760px) 68vw, 320px" width="400" height="500" alt="Портрет — кадър 015" decoding="async" loading="lazy"></a></div>
  <div class="allgrid" id="allF" data-gallery data-limit="6" data-step="111" data-more="#moreF" data-count="#countF" data-sizes="(max-width:760px) 33vw, 20vw"></div>
- <div class="more"><button class="btn" id="moreF" type="button">Покажи всички 111</button><p id="countF" aria-live="polite"></p></div>
+ <div class="more"><button class="btn" id="moreF" type="button">Покажи всички 111</button><button class="btn" id="lessF" type="button" hidden>Скрий снимките ↑</button><p id="countF" aria-live="polite"></p></div>
 </div></section>
 
 <section id="about" class="about"><div class="wrap about-grid">
@@ -218,7 +219,9 @@ body{padding-bottom:84px}
 })();
 </script>
 <script>
-(()=>{const b=document.getElementById('moreF'),g=document.getElementById('allF');if(b&&g)b.addEventListener('click',()=>g.classList.add('open'));})();
+(()=>{const b=document.getElementById('moreF'),l=document.getElementById('lessF'),g=document.getElementById('allF');if(!b||!g||!l)return;
+ b.addEventListener('click',()=>{g.classList.add('open');g.classList.remove('collapsed');l.hidden=false;});
+ l.addEventListener('click',()=>{g.classList.remove('open');g.classList.add('collapsed');l.hidden=true;b.hidden=false;const c=document.getElementById('countF');if(c)c.textContent='';document.getElementById('portfolio').scrollIntoView({behavior:'smooth'});});})();
 </script>
 <script src="assets/photos.js" defer></script><script src="assets/core.js" defer></script>
 </body></html>
